@@ -25,6 +25,7 @@ This repository will serve as a base definition for features, and best practices
 - FM output matching Yamaha's SFG and SFK FM Sound Synthesizer units. As both expansions are Yamaha 4-operator synthesis similar patches may be used on both chips. Matching mixing levels will allow seamless use of both or either cartridge with each other or the internal SSG.
 
  # Options that will affect compatibility with other Makoto-compatible products.
+- Additional addressing at 10h–13h to use the YM2608 internal SSG as a secondary MSX SSG
 - SSG I/O breakout (free external access to SSG I/O pins for hobby/extension use)
 - SSG I/O-controlled mixer
 - SSG I/O PCM (use of SSG I/O busses with resistor ladders as crude raw PCM channels)
