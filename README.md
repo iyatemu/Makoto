@@ -6,6 +6,7 @@ As a cartridge designed for use with MSX, the design aims for wide compatibility
 - MSX2
 - MSX2+
 - MSX Turbo-R
+
 As well as upcoming/in-development extensions to the MSX standard:
 - MSX+
 - MSX2++
